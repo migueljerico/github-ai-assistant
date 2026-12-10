@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "supertest": "^7.3.2",
     "vitest": "^5.1.2"
   },
